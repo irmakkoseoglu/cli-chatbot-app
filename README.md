@@ -14,12 +14,18 @@ A terminal chatbot built on the **Gemini Interactions API**, designed to explore
 ## Demo
 
 ```text
-You: hi its irmak
-AI: Hi Irmak! Nice to meet you. How are you doing today?
-[gemini-3.5-flash-lite | in: 5 | out: 15 | thinking: 0 | turn: $0.000039 | total: $0.000039]
+You: hi i am irmak
+AI: Hi Irmak! It's nice to meet you. How are you doing today? Is there anything I can help you with?
+Usage: 6 in | 27 out | 0 thought tokens| turn: $0.000069, total: $0.000069
+You: yes 
+AI: What's on your mind? How can I help you today?
+Usage: 37 in | 14 out | 0 thought tokens| turn: $0.000046, total: $0.000115
+You: what is my name 
+AI: Your name is Irmak! You told me just a moment ago. 😊
+Usage: 57 in | 15 out | 0 thought tokens| turn: $0.000055, total: $0.000170
+You: c^C
+Exiting...
 ```
-
-<!-- TODO: paste a longer REAL session here, e.g. the name-memory test and a fallback message. -->
 
 ## Setup
 
