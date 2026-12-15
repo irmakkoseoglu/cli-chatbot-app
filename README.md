@@ -26,8 +26,8 @@ AI: Hi Irmak! Nice to meet you. How are you doing today?
 Requires Python 3.11+ and a Gemini API key from [Google AI Studio](https://aistudio.google.com/).
 
 ```bash
-git clone https://github.com/irmakkoseoglu/gemini-cli-chat.git
-cd gemini-cli-chat
+git clone https://github.com/irmakkoseoglu/cli-chatbot-app.git
+cd cli-chatbot-app
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt

@@ -4,4 +4,4 @@ __pycache__/
 api.ipynb
 check_error.py
 temperature_Sampling.ipynb
-tiktoken.ipynb
+tiktoken.ipynb.DS_Store
