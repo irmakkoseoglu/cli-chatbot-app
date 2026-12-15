@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+api.ipynb
+check_error.py
+temperature_Sampling.ipynb
+tiktoken.ipynb
